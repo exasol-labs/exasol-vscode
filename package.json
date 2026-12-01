@@ -720,7 +720,7 @@
     "@vscode/vsce": "^4.1.0",
     "esbuild": "^0.28.1",
     "eslint": "^10.14.0",
-    "glob": "^14.0.3",
+    "glob": "^14.0.7",
     "hyparquet-writer": "^0.16.9",
     "jsdom": "^29.1.1",
     "mocha": "^12.0.3",
